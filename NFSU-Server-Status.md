@@ -28,8 +28,3 @@ function get_nfsu_data($address, $port)
 }
 ?>
 ```
-
-[Download PHP monitoring script](https://github.com/HarpyWar/nfsuserver/releases/download/client/nfsu_monitoring_0.0.3.zip) 
-
-[Download PHP stats script](https://github.com/HarpyWar/nfsuserver/releases/download/client/nfsu_stats_1.3.zip)
-
